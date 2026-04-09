@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\Hydra.Model\Hydra.Model.csproj" />
+		<ProjectReference Include="..\Hydra.Scrapper.Lib\Hydra.Scrapper.Lib.csproj" />
+		<ProjectReference Include="..\MongoInterface\MongoInterface.csproj" />
+	</ItemGroup>
+
+</Project>

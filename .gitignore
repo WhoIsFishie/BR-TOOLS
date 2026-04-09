@@ -1,0 +1,52 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# .NET / Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+.vs/
+*.ncrunch*
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish output
+publish/
+**/publish/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Runtime config files (may contain secrets like BotToken, ChatID, DB credentials)
+*.ini
+appsettings.*.json
+!appsettings.json
+secrets.json
+*.env
+.env*
+
+# Logs and data
+*.log
+*.tmp
+*.csv
+*.json.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
